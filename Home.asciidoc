@@ -1,1 +1,3 @@
 Welcome to the webapp-playground wiki!
+
+* [[List of interesting projects]]
