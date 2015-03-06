@@ -1,0 +1,9 @@
+* https://github.com/componentjs/component
+  * http://www.jongleberry.com/the-future-of-component.html
+  * http://duojs.org/
+  * https://normalize.github.io/
+* https://github.com/systemjs/systemjs
+* http://jamjs.org/
+* https://github.com/systemjs/systemjs
+* https://github.com/ModuleLoader/es6-module-loader
+* http://jspm.io/
